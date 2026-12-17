@@ -1,4 +1,4 @@
-# ☕ Nesne Tabanlı Programlama: Öğrenci ve Ders Otomasyonu
+<p align="center"><img src="assets/banner.svg" alt="Nesne Tabanlı Programlama: Öğrenci ve Ders Otomasyonu" width="100%"></p>
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=flat-square&logo=eclipseide&logoColor=white)
